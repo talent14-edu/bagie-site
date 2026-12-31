@@ -88,3 +88,13 @@ footer img{height:54px;width:auto}footer p{font:italic 400 20px var(--serif);col
  .tablo:not(.rota)::after,#yolculuk .tablo:last-child::after{background:linear-gradient(transparent 36%,rgba(13,26,43,.88) 70%)}
  .bas>.resim{object-position:86% 50%}#yolculuk .tablo:first-child>.resim{object-position:66% 50%}#yolculuk .tablo:last-child>.resim{object-position:71% 50%}
 }
+
+/* geniş ve alçak ekranda kırpma alttan olsun, leyleğin başı hep görünsün */
+.son>.resim{object-position:75% 0;transform-origin:50% 0}
+.son .metin{max-width:none}.son h2{max-width:none}
+header:not(.dolu){background:linear-gradient(rgba(13,26,43,.88),rgba(13,26,43,.6) 60%,transparent)}
+@media(min-width:801px){
+ .bas>.resim{object-position:75% 20%;transform-origin:50% 0}
+ #yolculuk .tablo:nth-child(2)>.resim{object-position:75% 32%}
+ .neler article{min-height:max(100svh,900px)}
+}
